@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "bridgecrewio/checkov-action",
+    "synced_tag": "v12.1347.0",
+    "synced_commit": "99bb2caf247dfd9f03cf984373bc6043d4e32ebf",
+    "archived": false
+  }
+}
